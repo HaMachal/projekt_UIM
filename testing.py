@@ -1,12 +1,3 @@
-"""Nezávislé testování odevzdaného řešení.
-
-Doplňte funkce nacti_model(), predzpracuj() a predikuj(). Zbytek skriptu neměňte.
-
-Spuštění:
-    python testing.py                      # použije cestu z DATA_PATH
-    python testing.py cesta/k/test.csv     # nebo cestu z příkazové řádky
-"""
-
 import sys
 from pathlib import Path
 
