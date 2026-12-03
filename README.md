@@ -22,3 +22,5 @@ Síla regularizace (c): 300
 
 Práh klasifikace: 0.64
 
+Po natrénování se model uloží do `model.joblib`
+
