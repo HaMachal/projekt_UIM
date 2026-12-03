@@ -13,11 +13,12 @@ Provést co možná nejpřesnější predikci přítomnosti známek diabetické 
 7. Standardizace upraveného datasetu s průměrem a směrodatnou odchylkou z trénovacích dat
 8. Uložení natrénovaného předzpracování do souboru `predzpracovani.joblib`
 
-## Trénování modelu – **LOGISTICKÁ REGRESE**
+## Trénování modelu – LOGISTICKÁ REGRESE
 Jako způsob pro binární klasifikaci dat byla zvolena motoda logistické regrese.
 
 **Hyperparametry:**
 
 Síla regularizace (c): 300
+
 Práh klasifikace: 0.64
 
