@@ -17,7 +17,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
 
-class VyberPrizanky(BaseEstimator, TransformerMixin):
+class VyberPriznaky(BaseEstimator, TransformerMixin):
     """Ponechá jen příznaky (bez sloupců kvalita a target) ve stejném pořadí jako při trénování."""
 
     def __init__(self, vyradit=("kvalita", "target")):
@@ -52,7 +52,7 @@ def vytvor_predzpracovani(k_sousedu: int = 5, prefix_exsudaty: str = "exsudaty_"
     """Sestaví (ještě nenatrénované) předzpracování."""
     return Pipeline(
         [
-            ("prizn", VyberPrizanky()),
+            ("prizn", VyberPriznaky()),
             ("log", Log1pSloupce(prefix=prefix_exsudaty)),
             ("imputace", KNNImputer(n_neighbors=k_sousedu)),
             ("skalovani", StandardScaler()),
