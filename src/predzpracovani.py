@@ -1,7 +1,7 @@
 """Předzpracování dat.
 
 Kroky, které se učí z dat (a ukládají se do modelu), jsou transformery sklearn:
-    1. VyberPrizanky   - zahodí sloupce kvalita a target, zafixuje pořadí sloupců
+    1. VyberPriznaky   - zahodí sloupce kvalita a target, zafixuje pořadí sloupců
     2. Log1pSloupce    - log(1 + x) na sloupcích exsudaty_*
     3. KNNImputer      - doplnění chybějících hodnot z k nejbližších trénovacích řádků
     4. StandardScaler  - standardizace (Z-skóre) s průměrem a směrodatnou odchylkou z trénovacích dat

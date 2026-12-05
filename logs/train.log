@@ -3,10 +3,10 @@ Po odstranění řádků s kvalita == 0: 799 vzorků
 Trénovací část: 639, odložená testovací část: 160
 
 5-fold křížová validace (MCC):
-  C = 300     průměr 0.568  (± 0.064)  foldy: [0.663, 0.528, 0.477, 0.606, 0.569]
+  C = 300     průměr 0.561  (± 0.070)  foldy: [0.637, 0.528, 0.45, 0.635, 0.556]
 Vybráno C = 300
 Odstraněno outlierů z trénovací části (|z| > 3.0): 6 řádků
 
-Odložená testovací část: TP=56 TN=70 FP=5 FN=29  MCC = 0.6084
+Odložená testovací část: TP=56 TN=71 FP=4 FN=29  MCC = 0.6241
 Finální model přetrénován na všech 799 vzorcích (odstraněno outlierů: 6)
 Uloženo: predzpracovani.joblib, model.joblib

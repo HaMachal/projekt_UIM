@@ -23,5 +23,5 @@ PRAH_Z = 3.0                       # řádek se v trénování odstraní, když 
 
 # --- model (logistická regrese) ---
 HODNOTY_C = [300]   # mřížka pro ladění síly regularizace
-PRAH_KLASIFIKACE = 0.64
+PRAH_KLASIFIKACE = 0.65
 FINALNI_MODEL_NA_VSECH_DATECH = True        # True = po ověření přetrénovat na celé trénovací sadě i s odloženou částí

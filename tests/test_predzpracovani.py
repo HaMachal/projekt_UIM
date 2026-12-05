@@ -5,7 +5,7 @@ import pandas as pd
 
 from src.predzpracovani import (
     Log1pSloupce,
-    VyberPrizanky,
+    VyberPriznaky,
     odstran_nizkou_kvalitu,
     odstran_outliery,
     vytvor_predzpracovani,
@@ -27,10 +27,10 @@ def umela_data(n=60, seed=0):
 
 
 class TestPredzpracovani(unittest.TestCase):
-    def test_vyber_prizanku_zahodi_kvalitu_a_target_a_drzi_poradi(self):
+    def test_vyber_priznaku_zahodi_kvalitu_a_target_a_drzi_poradi(self):
         x = umela_data()
         x["target"] = 0
-        v = VyberPrizanky().fit(x)
+        v = VyberPriznaky().fit(x)
         zamichane = x[x.columns[::-1]]
         vystup = v.transform(zamichane)
         self.assertNotIn("kvalita", vystup.columns)
