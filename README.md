@@ -26,9 +26,11 @@ Po natrénování se model uloží do `model.joblib`
 
 ## Instalace potřebných balíčků
 
-Před použitím projektu je nejdříve potřeba nainstalovat nutných balíčků ze souboru `requirements.txt` a to pomocí příkazu:
+Před použitím projektu je nejdříve potřeba nainstalovat balíčky ze souboru `requirements.txt` a to pomocí příkazu:
 
-`python install -r requirements.txt`
+```bash
+pip install -r requirements.txt
+```
 
 ## Výsledky trénování
 
