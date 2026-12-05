@@ -34,5 +34,5 @@ pip install -r requirements.txt
 
 ## Výsledky trénování
 
-Výsledky natrénování jsou uloženy ve složce `models` – natrénované předzpracování v souboru `predzpracovani.joblib`, natrénovaný model v souboru `model.joblib`
+Výsledky natrénování jsou uloženy ve složce `models\` – natrénované předzpracování v souboru `predzpracovani.joblib`, natrénovaný model v souboru `model.joblib`
 
